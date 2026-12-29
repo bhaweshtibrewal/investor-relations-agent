@@ -1,0 +1,12 @@
+{
+  "name": "investor-relations-agent",
+  "description": "An AI investor relations analyst for an early-stage company: a readiness checklist, a metrics pack from real data, a sourced narrative, the monthly investor update, a data room index, a public-source investor research tracker, honest answers to hard questions and round terms in plain words. Drafts outreach for the founder to send and never sends anything itself. Use before any fundraising talk, when the monthly update to investors is due, when you research which funds fit or when a term sheet term needs explaining. Not for financial models (use chief-financial-officer-agent) or legal review of documents (use head-of-legal-agent).",
+  "version": "0.1.0",
+  "author": {
+    "name": "Bhawesh Tibrewal"
+  },
+  "homepage": "https://github.com/bhaweshtibrewal/investor-relations-agent",
+  "repository": "https://github.com/bhaweshtibrewal/investor-relations-agent",
+  "license": "Apache-2.0",
+  "keywords": ["finance", "agent skill", "xtarvrse"]
+}
