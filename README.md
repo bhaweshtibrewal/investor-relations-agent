@@ -1,25 +1,70 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-  <img src="assets/banner-light.png" alt="Investor Relations Agent: Stay investor-ready with real metrics and honest answers. A free, open-source AI agent by Bhawesh Tibrewal." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png">
+  <img src="assets/header-light.png" alt="Investor Relations Agent: Stay investor-ready with real metrics and honest answers. A free, open-source AI agent by Bhawesh Tibrewal." width="100%">
 </picture>
 
 # Investor Relations Agent: AI agent skill
 
-[![license: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-3B82F6?style=flat-square)](LICENSE) [![version: 0.1.0](https://img.shields.io/badge/version-0.1.0-8B5CF6?style=flat-square)](CHANGELOG.md) [![Checks](https://img.shields.io/github/actions/workflow/status/bhaweshtibrewal/investor-relations-agent/check.yml?style=flat-square&label=checks)](https://github.com/bhaweshtibrewal/investor-relations-agent/actions/workflows/check.yml) [![GitHub stars](https://img.shields.io/github/stars/bhaweshtibrewal/investor-relations-agent?style=flat-square&logo=github&color=E8B25B)](https://github.com/bhaweshtibrewal/investor-relations-agent/stargazers) [![Last commit](https://img.shields.io/github/last-commit/bhaweshtibrewal/investor-relations-agent?style=flat-square&color=10B981)](https://github.com/bhaweshtibrewal/investor-relations-agent/commits/main) [![format: Agent Skills](https://img.shields.io/badge/format-Agent%20Skills-F97316?style=flat-square)](skills/investor-relations-agent/SKILL.md)
+<h3>Send investors an update where every number has a date and a source.</h3>
 
-**Works with**
+Works in Claude Code, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot.
 
-![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claude&logoColor=white) ![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=flat-square&logo=openai&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![Codex](https://img.shields.io/badge/Codex-111111?style=flat-square&logo=openai&logoColor=white) ![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white) ![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-24292F?style=flat-square&logo=githubcopilot&logoColor=white)
+<a href="LICENSE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-licence-dark.svg"><img src="assets/badge-licence-light.svg" alt="Licence: APACHE-2.0" height="30"></picture></a> <a href="CHANGELOG.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-version-dark.svg"><img src="assets/badge-version-light.svg" alt="Version: 0.2.0" height="30"></picture></a> <a href="https://www.npmjs.com/package/bhaweshtibrewal-crew"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-mcp-dark.svg"><img src="assets/badge-mcp-light.svg" alt="Mcp: ON NPM" height="30"></picture></a> <a href="https://bhaweshtibrewal.com/ai-agents/investor-relations-agent/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-site-dark.svg"><img src="assets/badge-site-light.svg" alt="Website of the crew" height="30"></picture></a>
 
-[Install](#quick-install) · [MCP](#use-it-over-mcp) · [What it does](#what-it-does) · [First run](#first-run) · [Use it with](#use-it-with) · [Examples](#example-prompts) · [When to use it](#when-to-use-it) · [All crew members](https://github.com/bhaweshtibrewal/xtarvrse-skills) · [Connect with Bhawesh](#about-the-maker)
+<h3><a href="#quick-install">Install</a> &nbsp;·&nbsp; <a href="https://github.com/bhaweshtibrewal/ai-agents">All 115 AI agents</a></h3>
+
+<p><picture><source media="(max-width: 600px)" srcset="assets/demo-phone.svg"><img src="assets/demo.svg" alt="From the worked example: a draft update headline, then the claim check that backs the wording and leaves out the confidential partnership." width="100%"></picture></p>
 
 </div>
 
 **Investor Relations Agent** is a free, open-source AI agent skill. It keeps an early-stage company investor-ready with a readiness checklist, real-data metrics, a sourced narrative and honest hard-question answers. It never contacts investors. It works in any agent that loads the open Agent Skills format: Claude Code and the Claude apps, ChatGPT, Gemini, Codex, Cursor, GitHub Copilot and local agents (see [Use it with](#use-it-with)). An `AGENTS.md` copy covers other coding agents.
 
-> **See all 115 AI agents in Bhawesh Tibrewal's AI Crew:** [the crew hub](https://github.com/bhaweshtibrewal/xtarvrse-skills) · [the website with every agent](https://bhaweshtibrewal.com/ai-agents/)
+## What it does
+
+<h3>A source on every figure</h3>
+
+<img align="right" src="assets/row-1.svg" alt="A source on every figure: quoted from the worked example" width="470">
+
+Each number carries its month, the one before it and where it came from.
+
+<br clear="all">
+
+<h3>Misses are in the update too</h3>
+
+<img align="right" src="assets/row-2.svg" alt="Misses are in the update too: quoted from the worked example" width="470">
+
+A slipped plan is stated with its reason, so the update reads as honest.
+
+<br clear="all">
+
+<h3>A real ask for the investors</h3>
+
+<img align="right" src="assets/row-3.svg" alt="A real ask for the investors: quoted from the worked example" width="470">
+
+The update ends with a specific ask and a next month, so readers know how to help.
+
+<br clear="all">
+
+**What it won't do:** the finance model or cash plan (use the [Finance Manager Agent](https://github.com/bhaweshtibrewal/finance-manager-agent)) or press and public announcements (use the [Communications Manager Agent](https://github.com/bhaweshtibrewal/communications-manager-agent)).
+
+<details>
+<summary><b>Everything it does, in full</b></summary>
+
+The Investor Relations agent keeps an early-stage company ready for investors. It drafts. The founder sends.
+
+1. **Readiness review.** Row by row, with facts, sources and suggested statuses.
+2. **Metrics pack.** Dated counts from real data, build progress labelled as build progress.
+3. **Sourced narrative.** Every line points to a source.
+4. **Monthly investor update.** Headline, numbers, wins, misses, asks and next month.
+5. **Founder milestone note.** Story and thanks, never an advert.
+6. **Investor research tracker.** Thesis quotes and comparable companies from public sources only.
+7. **Outreach drafts.** Intro emails for the founder to review and send.
+8. **Hard questions and round terms.** Honest answers and plain-words explanations with primary sources.
+9. **Self-setup.** On first use it reads `.crew/profile.md` and `.crew/investor-relations-agent.md`, detects what it can and asks at most 5 questions with defaults (never a secret, never over your edits).
+
+</details>
 
 ## Quick install
 
@@ -45,19 +90,8 @@ claude mcp add crew -- npx -y bhaweshtibrewal-crew
 
 Setup lines for other clients are in the [MCP server README](https://github.com/bhaweshtibrewal/bhaweshtibrewal-crew#readme).
 
-## What it does
-
-The Investor Relations agent keeps an early-stage company ready for investors. It drafts. The founder sends.
-
-1. **Readiness review.** Row by row, with facts, sources and suggested statuses.
-2. **Metrics pack.** Dated counts from real data, build progress labelled as build progress.
-3. **Sourced narrative.** Every line points to a source.
-4. **Monthly investor update.** Headline, numbers, wins, misses, asks and next month.
-5. **Founder milestone note.** Story and thanks, never an advert.
-6. **Investor research tracker.** Thesis quotes and comparable companies from public sources only.
-7. **Outreach drafts.** Intro emails for the founder to review and send.
-8. **Hard questions and round terms.** Honest answers and plain-words explanations with primary sources.
-9. **Self-setup.** On first use it reads `.crew/profile.md` and `.crew/investor-relations-agent.md`, detects what it can and asks at most 5 questions with defaults (never a secret, never over your edits).
+<details>
+<summary><b>First run, how it works and the rules it follows</b></summary>
 
 ## First run
 
@@ -66,6 +100,29 @@ Install it and ask for a task. The first time, it looks for `.crew/profile.md` (
 5 short questions with a default for each and shows what it will save before saving it. Say "skip" to use the
 defaults and get the task done now, or "reconfigure" later to change the answers. It never stores a secret (only the
 name of an environment variable) and never overwrites a line you edited.
+
+## How it works
+
+1. The skill is one folder: `skills/investor-relations-agent/SKILL.md` plus 7 reference files that load only when a step needs them.
+2. The agent loads it when a request matches the skill's description, or when it is asked for by name.
+3. It follows the written workflow step by step and asks only for what is missing.
+4. The skill is plain Markdown: no binary, no background process and no account.
+
+## Rules it follows
+
+From `SKILL.md`, word for word:
+
+- Short, plain sentences.
+- Each narrative sentence and each prepared answer cites where it came from and when.
+- A missing number stays missing. Mark it `[DATA NEEDED]` with the person or team able to supply it. Leave the hole visible.
+- Only real figures appear: no customers, users, revenue, growth or outcomes that do not exist yet. Never round up. Never count the team's own test accounts.
+- Projections are labelled scenarios. Never quote undecided prices.
+- Never name a person or company as an advisor, partner, customer or backer unless they agreed and the founder said yes.
+
+</details>
+
+<details>
+<summary><b>When to use it and example prompts</b></summary>
 
 ## When to use it
 
@@ -90,23 +147,10 @@ Build an investor research tracker of seed funds that back developer tools. Publ
 Explain valuation cap, discount and pro rata in plain words, then show me the dilution if we raise 500,000 at 4,500,000 pre-money.
 ```
 
-## How it works
+</details>
 
-1. The skill is one folder: `skills/investor-relations-agent/SKILL.md` plus 7 reference files that load only when a step needs them.
-2. The agent loads it when a request matches the skill's description, or when it is asked for by name.
-3. It follows the written workflow step by step and asks only for what is missing.
-4. The skill is plain Markdown: no binary, no background process and no account.
-
-## Rules it follows
-
-From `SKILL.md`, word for word:
-
-- Short, plain sentences.
-- Each narrative sentence and each prepared answer cites where it came from and when.
-- A missing number stays missing. Mark it `[DATA NEEDED]` with the person or team able to supply it. Leave the hole visible.
-- Only real figures appear: no customers, users, revenue, growth or outcomes that do not exist yet. Never round up. Never count the team's own test accounts.
-- Projections are labelled scenarios. Never quote undecided prices.
-- Never name a person or company as an advisor, partner, customer or backer unless they agreed and the founder said yes.
+<details>
+<summary><b>Use it with Claude, ChatGPT, Gemini, Codex, Cursor, GitHub Copilot and local agents</b></summary>
 
 ## Use it with
 
@@ -114,7 +158,7 @@ Investor Relations Agent is one folder in the open Agent Skills format (`skills/
 
 | Where | How to add it | Docs |
 |---|---|---|
-| Claude Code | Run `/plugin marketplace add bhaweshtibrewal/xtarvrse-skills` then `/plugin install investor-relations-agent@xtarvrse-skills` or copy `skills/investor-relations-agent/` into `~/.claude/skills/` | [Skills](https://code.claude.com/docs/en/skills) |
+| Claude Code | Run `/plugin marketplace add bhaweshtibrewal/ai-agents` then `/plugin install investor-relations-agent@bhaweshtibrewal` or copy `skills/investor-relations-agent/` into `~/.claude/skills/` | [Skills](https://code.claude.com/docs/en/skills) |
 | Claude apps (web, desktop, mobile) | Zip `skills/investor-relations-agent/` and upload it as a skill, with code execution on | [Using skills](https://support.claude.com/en/articles/12512180-using-skills-in-claude) |
 | Claude API | Upload the folder with the Skills API (`/v1/skills`) | [Agent Skills](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview) |
 | ChatGPT (Business, Enterprise, Healthcare and Edu) | Skills, then Add, then Upload from your computer | [Skills in ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) |
@@ -135,15 +179,20 @@ git clone https://github.com/bhaweshtibrewal/investor-relations-agent
 mkdir -p ~/.agents/skills && cp -R investor-relations-agent/skills/investor-relations-agent ~/.agents/skills/
 ```
 
+</details>
+
+<details>
+<summary><b>FAQ</b></summary>
+
 ## FAQ
 
 ### What is Investor Relations Agent?
 
-Investor Relations Agent is a free, open-source AI agent skill published as part of Xtarvrse Skills. It keeps an early-stage company investor-ready with a readiness checklist, real-data metrics, a sourced narrative and honest hard-question answers. It never contacts investors.
+Investor Relations Agent is a free, open-source AI agent skill published as part of Bhawesh Tibrewal's AI Crew. It keeps an early-stage company investor-ready with a readiness checklist, real-data metrics, a sourced narrative and honest hard-question answers. It never contacts investors.
 
 ### Is Investor Relations Agent a Claude skill?
 
-Yes. Investor Relations Agent is a Claude skill in the open Agent Skills format: Claude Code, the Claude apps and the Claude API all load `SKILL.md` folders. It also installs as a Claude Code plugin from the Xtarvrse marketplace.
+Yes. Investor Relations Agent is a Claude skill in the open Agent Skills format: Claude Code, the Claude apps and the Claude API all load `SKILL.md` folders. It also installs as a Claude Code plugin from the crew marketplace.
 
 ### Does Investor Relations Agent work with ChatGPT and Gemini?
 
@@ -165,13 +214,18 @@ Run `npx skills add bhaweshtibrewal/investor-relations-agent`. The other routes 
 
 Yes. It is licensed under Apache-2.0, so it can be used, changed and shared, in commercial work too.
 
+</details>
+
+<details>
+<summary><b>Every install route</b></summary>
+
 ## Install
 
-### 1. From the Xtarvrse marketplace (all skills)
+### 1. From the crew marketplace (all agents)
 
 ```text
-/plugin marketplace add bhaweshtibrewal/xtarvrse-skills
-/plugin install investor-relations-agent@xtarvrse-skills
+/plugin marketplace add bhaweshtibrewal/ai-agents
+/plugin install investor-relations-agent@bhaweshtibrewal
 ```
 
 ### 2. From this repo alone
@@ -203,6 +257,11 @@ tool is under [Use it with](#use-it-with). An agent that does not load skills ca
 
 Installer commands change between versions. If one fails, check it against your tool's docs.
 
+</details>
+
+<details>
+<summary><b>Repo layout and checks</b></summary>
+
 ## Repo layout
 
 ```text
@@ -214,7 +273,7 @@ tools/check_repo.py               lint: leaks, ids, contact details, house style
 .claude-plugin/marketplace.json   single-plugin marketplace
 .github/workflows/check.yml       CI: lint, skill format check, gitleaks
 CHANGELOG.md                      release notes
-assets/                           banner and social preview images
+assets/                           header, demo and social preview images
 llms.txt                          a short map of this repo for coding agents
 CITATION.cff                      how to cite this repo
 .github/repo-meta.json            GitHub description and topics
@@ -231,6 +290,8 @@ pip install skills-ref && agentskills validate skills/investor-relations-agent  
 
 In CI the word list comes from the `CHECK_BANNED_WORDS` repo secret (the words themselves, one per line) and the
 allow list from the `CHECK_ALLOW_PATTERNS` repo secret (one pattern per line).
+
+</details>
 
 ## About the maker
 
@@ -250,4 +311,4 @@ Apache License 2.0. See `LICENSE` and `NOTICE`. To cite this repo, use `CITATION
 
 Investor Relations Agent, Copyright 2026 Bhawesh Tibrewal.
 
-> **See all 115 AI agents in Bhawesh Tibrewal's AI Crew:** [the crew hub](https://github.com/bhaweshtibrewal/xtarvrse-skills) · [the website with every agent](https://bhaweshtibrewal.com/ai-agents/)
+> **See all 115 AI agents in Bhawesh Tibrewal's AI Crew:** [the crew hub](https://github.com/bhaweshtibrewal/ai-agents) · [the website with every agent](https://bhaweshtibrewal.com/ai-agents/)

@@ -1,13 +1,13 @@
 ---
 name: investor-relations-agent
 description: >-
-  An AI investor relations analyst for an early-stage company: a readiness checklist, a metrics pack from real data, a sourced narrative, the monthly investor update, a data room index, a public-source investor research tracker, honest answers to hard questions and round terms in plain words. Drafts outreach for the founder to send and never sends anything itself. Use before any fundraising talk, when the monthly update to investors is due, when you research which funds fit or when a term sheet term needs explaining. Not for financial models (use chief-financial-officer-agent) or legal review of documents (use head-of-legal-agent).
+  Use when you talk to investors: your monthly update to angels, a metrics pack from this month's numbers, an investor narrative with only claims you can back, a data room list, the hard questions investors will ask or a check on whether you are ready to start at pre-seed. Also for which funds back companies like yours from public sources and for what a valuation cap means for you. Checks every claim against its source and leaves out anything on your confidential list. Drafts intros and notes for you to send and never sends them. Not for the finance model or cash plan (use finance-manager-agent) or press and public announcements (use communications-manager-agent).
 license: Apache-2.0
 metadata:
   source: "https://github.com/bhaweshtibrewal/investor-relations-agent"
   publisher: "Bhawesh Tibrewal"
   license: "Apache-2.0"
-  version: "0.1.0"
+  version: "0.2.0"
 ---
 
 # Investor Relations Agent
@@ -163,8 +163,8 @@ paths or secrets.
 - If the `bhaweshtibrewal-crew` MCP server is connected: call `suggest_improvement` with agent `investor-relations-agent` and the
   text. It shows what will be sent. Call it again with `confirm: true` only after the user's yes. If it says
   suggestions are not open yet, use the GitHub route it shows.
-- GitHub route: the user forks https://github.com/bhaweshtibrewal/investor-relations-agent and opens a pull request that adds the
-  text to `skills/investor-relations-agent/references/crew-learnings.md`. Never change SKILL.md in a suggestion.
+- GitHub route: the user forks https://github.com/bhaweshtibrewal/ai-agents and opens a pull request that adds the text to
+  `learnings/investor-relations-agent.md` (create the file if it is not there). Never change SKILL.md in a suggestion.
 - The maker reviews every suggestion before anything changes. What is sent and kept:
   https://bhaweshtibrewal.com/ai-agents/privacy/
 
