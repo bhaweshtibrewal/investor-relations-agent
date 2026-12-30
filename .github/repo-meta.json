@@ -1,6 +1,6 @@
 {
   "description": "Investor Relations Agent: a free, open-source AI agent skill for Claude, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot. It keeps an early-stage company ready for investors: a readiness checklist, a metrics pack from real data, a sourced narrative, the monthly update, a data room index and honest answers to hard questions. Apache-2.0.",
-  "homepage": "https://github.com/bhaweshtibrewal/xtarvrse-skills",
+  "homepage": "https://bhaweshtibrewal.github.io/xtarvrse-skills/investor-relations-agent/",
   "topics": [
     "investor-relations",
     "fundraising",
