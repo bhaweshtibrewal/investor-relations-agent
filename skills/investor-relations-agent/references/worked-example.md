@@ -7,6 +7,8 @@ pre-launch round.
 
 - Product report (as of 31 May): 410 signed up, 96 reached first value, 22 active in week 4, 3 paying.
 - Last month: 300 signed up, 70 reached first value, 15 active in week 4, 1 paying.
+- Same day: 2 in 5 accounts with first value reached it on day one, 1 in 5 last month.
+- Founder's notes: setup screen shipped 12 May. Integration moved to July because a supplier changed its access rules.
 - Finance (accounts closed 3 June): 182,000 in bank, monthly burn 14,000.
 - Founder's confidential topics list: the long-term platform plan, a pending partnership.
 - Founder's ask: an intro to someone who has run a support team of five.
@@ -16,7 +18,8 @@ pre-launch round.
 ```
 Subject: Company A update, May
 
-Headline: three paying customers (up from one). The new setup screen doubled same-day first value.
+Headline: three paying customers (up from one). Same-day first value doubled in the month
+the new setup screen shipped.
 
 Numbers (as of 31 May)
 - Signed up: 410 (April 300) · source: product report 1 June
