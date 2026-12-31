@@ -2,6 +2,12 @@
 
 All notable changes to Investor relations are listed here. Versions follow semantic versioning.
 
+## v0.5.1
+
+- The page has a new title: "Investor Relations: know what you give away before you raise". What it runs in stands in the first line under it.
+- New part "Make this agent better": how to report a wrong answer or change the text in the browser, without a terminal.
+- `tools/check_repo.py` is the crew's current copy.
+
 ## v0.5.0
 
 - New: `scripts/dilution.py` shows each holder's share after a priced round at up to three valuations. It handles post-money and older
