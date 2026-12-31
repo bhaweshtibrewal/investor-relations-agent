@@ -2,12 +2,12 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png">
-  <img src="assets/header-light.png" alt="Investor Relations Agent: Stay investor-ready with real metrics and honest answers. A free, open-source AI agent by Bhawesh Tibrewal." width="100%">
+  <img src="assets/header-light.png" alt="Investor Relations Agent: See what your SAFEs and notes leave you after the next round. A free, open-source AI agent by Bhawesh Tibrewal." width="100%">
 </picture>
 
 # Investor Relations Agent: AI agent skill
 
-<h3>Send investors an update where every number has a date and a source.</h3>
+<h3>See what your SAFEs and notes leave you after the next round.</h3>
 
 Works in Claude Code, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot.
 
@@ -15,7 +15,7 @@ Works in Claude Code, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot.
 
 <h3><a href="#quick-install">Install</a> &nbsp;·&nbsp; <a href="https://github.com/bhaweshtibrewal/ai-agents">The whole AI crew</a></h3>
 
-<p><picture><source media="(max-width: 600px)" srcset="assets/demo-phone.svg"><img src="assets/demo.svg" alt="From the worked example: a draft update headline, then the claim check that backs the wording and leaves out the confidential partnership." width="100%"></picture></p>
+<p><picture><source media="(max-width: 600px)" srcset="assets/demo-phone.svg"><img src="assets/demo.svg" alt="A captured run of dilution.py on an invented company: each founder goes from 45 percent to 21, 27.8 or 30.3 percent, depending on the value of the next round." width="100%"></picture></p>
 
 </div>
 
@@ -23,17 +23,25 @@ Works in Claude Code, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot.
 
 ## What it does
 
+<h3>The number that hurts</h3>
+
+<img align="right" src="assets/row-1.svg" alt="The number that hurts: quoted from the worked example" width="470">
+
+It says in points and money where your share went, not only what the new investor takes.
+
+<br clear="all">
+
 <h3>A source on every figure</h3>
 
-<img align="right" src="assets/row-1.svg" alt="A source on every figure: quoted from the worked example" width="470">
+<img align="right" src="assets/row-2.svg" alt="A source on every figure: quoted from the worked example" width="470">
 
-Each number carries its month, the one before it and where it came from.
+The monthly update gives each number its month, the one before it and where it came from.
 
 <br clear="all">
 
 <h3>Misses are in the update too</h3>
 
-<img align="right" src="assets/row-2.svg" alt="Misses are in the update too: quoted from the worked example" width="470">
+<img align="right" src="assets/row-3.svg" alt="Misses are in the update too: quoted from the worked example" width="470">
 
 A slipped plan is stated with its reason, so the update reads as honest.
 
@@ -41,7 +49,7 @@ A slipped plan is stated with its reason, so the update reads as honest.
 
 <h3>A real ask for the investors</h3>
 
-<img align="right" src="assets/row-3.svg" alt="A real ask for the investors: quoted from the worked example" width="470">
+<img align="right" src="assets/row-4.svg" alt="A real ask for the investors: quoted from the worked example" width="470">
 
 The update ends with a specific ask and a next month, so readers know how to help.
 
@@ -68,10 +76,19 @@ Not legal, tax or investment advice.
 
 </details>
 
-## What the script does not do
+<details>
+<summary><b>Repeat the runs on this page</b></summary>
 
-`dilution.py` gives the same results as the three worked examples in Y Combinator's SAFE user guide. It does not count pro rata rights,
-side letters or tax. It is not legal or investment advice.
+Every terminal on this page is a captured run of the files in this repo. Nothing in it was edited, long lines are only
+wrapped. To repeat them:
+
+```bash
+git clone https://github.com/bhaweshtibrewal/investor-relations-agent
+cd investor-relations-agent/skills/investor-relations-agent/scripts/sample
+python3 ../dilution.py captable.csv --raise 3m --pre 6m,12m,18m --pool 10 | head -13
+```
+
+</details>
 
 ## Quick install
 
@@ -154,6 +171,16 @@ Build an investor research tracker of seed funds that back developer tools. Publ
 
 Explain valuation cap, discount and pro rata in plain words, then show me the dilution if we raise 500,000 at 4,500,000 pre-money.
 ```
+
+</details>
+
+<details>
+<summary><b>What it does not do</b></summary>
+
+## What the script does not do
+
+`dilution.py` gives the same results as the three worked examples in Y Combinator's SAFE user guide. It does not count pro rata rights,
+side letters or tax. It is not legal or investment advice.
 
 </details>
 

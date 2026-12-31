@@ -8,7 +8,7 @@
     {
       "name": "investor-relations-agent",
       "source": "./",
-      "description": "Use when you talk to investors: your monthly update to angels, a metrics pack from this month's numbers, an investor narrative with only claims you can back, a data room list, the hard questions investors will ask or a check on whether you are ready to start at pre-seed. Also for which funds back companies like yours from public sources and for what a valuation cap means for you. Checks every claim against its source and leaves out anything on your confidential list. Drafts intros and notes for you to send and never sends them. Not for the finance model or cash plan (use finance-manager-agent) or press and public announcements (use communications-manager-agent)."
+      "description": "Use when you talk to investors: what a valuation cap means for you and what your SAFEs and notes cost you at the next round, your monthly update to angels, a metrics pack from this month's numbers, an investor narrative with only claims you can back, a data room list, the hard questions investors will ask or a check on whether you are ready to start at pre-seed. Also for which funds back companies like yours from public sources. Has a script that stacks SAFEs, notes, an option pool and a priced round and shows each holder's share at three valuations. Checks every claim against its source and leaves out anything on your confidential list. Drafts intros and notes for you to send and never sends them. Not for the finance model or cash plan (use finance-manager-agent) or press and public announcements (use communications-manager-agent)."
     }
   ]
 }
