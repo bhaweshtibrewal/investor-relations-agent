@@ -19,22 +19,7 @@ Works in Claude Code, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot.
 
 </div>
 
-**Investor Relations Agent** is a free, open-source AI agent skill. It keeps an early-stage company investor-ready with a readiness checklist, real-data metrics, a sourced narrative and honest hard-question answers. It never contacts investors. It works in any agent that loads the open Agent Skills format: Claude Code and the Claude apps, ChatGPT, Gemini, Codex, Cursor, GitHub Copilot and local agents (see [Use it with](#use-it-with)). An `AGENTS.md` copy covers other coding agents.
-
-**You signed four SAFEs and notes. What do you still own after the next round?** Most founders take off the new investor's 20 percent and stop
-there. A small script counts the rest:
-
-```text
-$ python3 scripts/dilution.py scripts/sample/captable.csv --raise 3m --pre 6m,12m,18m --pool 10
-                             today   at 6,000,000  at 12,000,000  at 18,000,000
-Founder 1                    45.0%          21.0%          28.0%          30.4%
-Angel 1 (first cheque)           -           2.9%           3.6%           3.9%
-Free options                  4.0%          10.0%          10.0%          10.0%
-New money                        -          33.3%          20.0%          14.3%
-```
-
-Shortened, from an invented company. It gives the same results as the three worked examples in Y Combinator's SAFE user guide. It does not count
-pro rata rights, side letters or tax. It is not legal or investment advice. Run it inside `skills/investor-relations-agent/`.
+**Investor Relations Agent** is a free, open-source AI agent skill. It shows what your SAFEs and notes leave you after a round, writes the monthly update with a source on every number and prepares honest answers to hard questions. It never contacts investors. It works in any agent that loads the open Agent Skills format: Claude Code and the Claude apps, ChatGPT, Gemini, Codex, Cursor, GitHub Copilot and local agents (see [Use it with](#use-it-with)). An `AGENTS.md` copy covers other coding agents.
 
 ## What it does
 
@@ -82,6 +67,11 @@ The Investor Relations agent helps a founder who raises money without a finance 
 Not legal, tax or investment advice.
 
 </details>
+
+## What the script does not do
+
+`dilution.py` gives the same results as the three worked examples in Y Combinator's SAFE user guide. It does not count pro rata rights,
+side letters or tax. It is not legal or investment advice.
 
 ## Quick install
 
