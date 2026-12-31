@@ -2,6 +2,13 @@
 
 All notable changes to Investor relations are listed here. Versions follow semantic versioning.
 
+## v0.5.0
+
+- New: `scripts/dilution.py` shows each holder's share after a priced round at up to three valuations. It handles post-money and older
+  SAFEs, notes with interest, discounts and a larger option pool. Tests compare it with the three worked examples in Y Combinator's guide.
+- New: the worked example shows in points and money what a low first cap cost two founders.
+- Changed: a founder without a finance person is the default. `SKILL.md` is shorter and gives a first result before it asks anything.
+
 ## v0.4.0
 
 - The worked example is corrected: what it says now follows from its own numbers and sources.

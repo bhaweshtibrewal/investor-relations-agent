@@ -11,7 +11,7 @@
 
 Works in Claude Code, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot.
 
-<a href="LICENSE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-licence-dark.svg"><img src="assets/badge-licence-light.svg" alt="Licence: APACHE-2.0" height="30"></picture></a> <a href="CHANGELOG.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-version-dark.svg"><img src="assets/badge-version-light.svg" alt="Version: 0.4.0" height="30"></picture></a> <a href="https://www.npmjs.com/package/bhaweshtibrewal-crew"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-mcp-dark.svg"><img src="assets/badge-mcp-light.svg" alt="Mcp: ON NPM" height="30"></picture></a> <a href="https://bhaweshtibrewal.com/ai-agents/investor-relations-agent/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-site-dark.svg"><img src="assets/badge-site-light.svg" alt="Website of the crew" height="30"></picture></a>
+<a href="LICENSE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-licence-dark.svg"><img src="assets/badge-licence-light.svg" alt="Licence: APACHE-2.0" height="30"></picture></a> <a href="CHANGELOG.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-version-dark.svg"><img src="assets/badge-version-light.svg" alt="Version: 0.5.0" height="30"></picture></a> <a href="https://www.npmjs.com/package/bhaweshtibrewal-crew"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-mcp-dark.svg"><img src="assets/badge-mcp-light.svg" alt="Mcp: ON NPM" height="30"></picture></a> <a href="https://bhaweshtibrewal.com/ai-agents/investor-relations-agent/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-site-dark.svg"><img src="assets/badge-site-light.svg" alt="Website of the crew" height="30"></picture></a>
 
 <h3><a href="#quick-install">Install</a> &nbsp;·&nbsp; <a href="https://github.com/bhaweshtibrewal/ai-agents">The whole AI crew</a></h3>
 
@@ -20,6 +20,21 @@ Works in Claude Code, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot.
 </div>
 
 **Investor Relations Agent** is a free, open-source AI agent skill. It keeps an early-stage company investor-ready with a readiness checklist, real-data metrics, a sourced narrative and honest hard-question answers. It never contacts investors. It works in any agent that loads the open Agent Skills format: Claude Code and the Claude apps, ChatGPT, Gemini, Codex, Cursor, GitHub Copilot and local agents (see [Use it with](#use-it-with)). An `AGENTS.md` copy covers other coding agents.
+
+**You signed four SAFEs and notes. What do you still own after the next round?** Most founders take off the new investor's 20 percent and stop
+there. A small script counts the rest:
+
+```text
+$ python3 scripts/dilution.py scripts/sample/captable.csv --raise 3m --pre 6m,12m,18m --pool 10
+                             today   at 6,000,000  at 12,000,000  at 18,000,000
+Founder 1                    45.0%          21.0%          28.0%          30.4%
+Angel 1 (first cheque)           -           2.9%           3.6%           3.9%
+Free options                  4.0%          10.0%          10.0%          10.0%
+New money                        -          33.3%          20.0%          14.3%
+```
+
+Shortened, from an invented company. It gives the same results as the three worked examples in Y Combinator's SAFE user guide. It does not count
+pro rata rights, side letters or tax. It is not legal or investment advice. Run it inside `skills/investor-relations-agent/`.
 
 ## What it does
 
@@ -52,17 +67,19 @@ The update ends with a specific ask and a next month, so readers know how to hel
 <details>
 <summary><b>Everything it does, in full</b></summary>
 
-The Investor Relations agent keeps an early-stage company ready for investors. It drafts. The founder sends.
+The Investor Relations agent helps a founder who raises money without a finance person. It drafts. The founder sends.
 
-1. **Readiness review.** Row by row, with facts, sources and suggested statuses.
-2. **Metrics pack.** Dated counts from real data, build progress labelled as build progress.
-3. **Sourced narrative.** Every line points to a source.
-4. **Monthly investor update.** Headline, numbers, wins, misses, asks and next month.
-5. **Founder milestone note.** Story and thanks, never an advert.
-6. **Investor research tracker.** Thesis quotes and comparable companies from public sources only.
-7. **Outreach drafts.** Intro emails for the founder to review and send.
-8. **Hard questions and round terms.** Honest answers and plain-words explanations with primary sources.
-9. **Self-setup.** On first use it reads `.crew/profile.md` and `.crew/investor-relations-agent.md`, detects what it can and asks at most 5 questions with defaults (never a secret, never over your edits).
+1. **What a cap costs.** Each holder's share after a round at three valuations, with SAFEs, notes and the option pool.
+2. **Before you sign another one.** The same table with and without it, and the lines a lawyer should read.
+3. **Monthly investor update.** The same numbers each month, wins, misses and one ask.
+4. **Claim check.** Each claim with its source, each growth word with its base.
+5. **Hard questions.** True answers with their proof, "not yet" among them.
+6. **Ready to raise?** What is there, what is missing and a list for the data room.
+7. **Funds from public sources.** Their own words, stage and companies like yours.
+8. **Drafts for a first mail and a milestone note.** Never sent by the agent.
+9. **Round terms in plain words.** With links to the standard documents.
+
+Not legal, tax or investment advice.
 
 </details>
 
@@ -95,29 +112,30 @@ Setup lines for other clients are in the [MCP server README](https://github.com/
 
 ## First run
 
-Install it and ask for a task. The first time, it looks for `.crew/profile.md` (facts every crew member shares) and
-`.crew/investor-relations-agent.md` (this role's answers). If they are missing it detects what it can from your project, asks at most
-5 short questions with a default for each and shows what it will save before saving it. Say "skip" to use the
-defaults and get the task done now, or "reconfigure" later to change the answers. It never stores a secret (only the
-name of an environment variable) and never overwrites a line you edited.
+You get a first result from what you paste, before any question. Then the skill reads `.crew/profile.md` (shared by
+every crew member) and `.crew/investor-relations-agent.md` if they exist, asks at most 3 short questions with defaults
+and offers to save the answers. They are which topics must never leave the company, where the cap table is and which
+numbers went into the last update. Skip any question, or say "reconfigure" later. No secrets are stored, only
+environment variable names.
 
 ## How it works
 
 1. The skill is one folder: `skills/investor-relations-agent/SKILL.md` plus 7 reference files that load only when a step needs them.
 2. The agent loads it when a request matches the skill's description, or when it is asked for by name.
 3. It follows the written workflow step by step and asks only for what is missing.
-4. The skill is plain Markdown: no binary, no background process and no account.
+4. The skill is Markdown and one small Python script (standard library, no network): no binary, no background process and no account.
 
 ## Rules it follows
 
 From `SKILL.md`, word for word:
 
-- Short, plain sentences.
-- Each narrative sentence and each prepared answer cites where it came from and when.
-- A missing number stays missing. Mark it `[DATA NEEDED]` with the person or team able to supply it. Leave the hole visible.
-- Only real figures appear: no customers, users, revenue, growth or outcomes that do not exist yet. Never round up. Never count the team's own test accounts.
-- Projections are labelled scenarios. Never quote undecided prices.
-- Never name a person or company as an advisor, partner, customer or backer unless they agreed and the founder said yes.
+- Only real figures with a date and a source. A gap is `[DATA NEEDED]` with the person who has it. Never round up.
+- The misses are always in the update. So are the same numbers as last month.
+- A growth word needs its base: "doubled, from 2 to 4".
+- Test accounts of the team are never users.
+- Ask once for the topics that must never leave the company. Check every draft against that list.
+- Never name an advisor, partner, customer or investor who did not agree.
+- Nothing is sent, uploaded or shared by you. No contact with an investor.
 
 </details>
 
@@ -267,7 +285,9 @@ Installer commands change between versions. If one fails, check it against your 
 ```text
 skills/investor-relations-agent/SKILL.md          the workflow (Agent Skills format)
 skills/investor-relations-agent/references/       playbooks, templates and checklists
+skills/investor-relations-agent/scripts/   the script the skill runs, with sample data beside it
 AGENTS.md                         the same workflow for other agents
+tests/                            plain-assert tests (python3 tests/run_all.py)
 tools/check_repo.py               lint: leaks, ids, contact details, house style
 .claude-plugin/plugin.json        plugin manifest
 .claude-plugin/marketplace.json   single-plugin marketplace
@@ -284,6 +304,7 @@ CITATION.cff                      how to cite this repo
 ```bash
 export CHECK_BANNED_WORDS=path/to/banned-words.txt   # your own private list, one word per line, never committed
 python3 tools/check_repo.py --generic   # --generic turns off checks that only apply to video-study repos
+python3 tests/run_all.py   # the tests: standard library only, no network
 gitleaks detect --source .
 pip install skills-ref && agentskills validate skills/investor-relations-agent   # the skills-ref package installs agentskills
 ```

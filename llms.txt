@@ -5,7 +5,7 @@
 Investor Relations Agent is part of Bhawesh Tibrewal's AI Crew (https://github.com/bhaweshtibrewal/ai-agents).
 Made by Bhawesh Tibrewal. Source: https://github.com/bhaweshtibrewal/investor-relations-agent. Apache-2.0. See NOTICE.
 Made by Bhawesh Tibrewal (https://github.com/bhaweshtibrewal). Help: https://www.linkedin.com/in/bhaweshtibrewal
-Licence: Apache-2.0. Version: 0.4.0. The skill file is the source of truth for the workflow.
+Licence: Apache-2.0. Version: 0.5.0. The skill file is the source of truth for the workflow.
 
 Self-setup: on first use it reads .crew/profile.md and .crew/investor-relations-agent.md, detects what it can and asks at most 5 questions with defaults; "reconfigure" asks again.
 ## Use it with
@@ -27,6 +27,7 @@ Self-setup: on first use it reads .crew/profile.md and .crew/investor-relations-
 - [readiness-and-data-room.md](https://github.com/bhaweshtibrewal/investor-relations-agent/blob/main/skills/investor-relations-agent/references/readiness-and-data-room.md): reference the skill loads on demand
 - [terms-glossary.md](https://github.com/bhaweshtibrewal/investor-relations-agent/blob/main/skills/investor-relations-agent/references/terms-glossary.md): reference the skill loads on demand
 - [worked-example.md](https://github.com/bhaweshtibrewal/investor-relations-agent/blob/main/skills/investor-relations-agent/references/worked-example.md): reference the skill loads on demand
+- [dilution.py](https://github.com/bhaweshtibrewal/investor-relations-agent/blob/main/skills/investor-relations-agent/scripts/dilution.py): standard-library script the skill runs
 
 ## Install
 
