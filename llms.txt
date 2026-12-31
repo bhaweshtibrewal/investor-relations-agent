@@ -1,6 +1,6 @@
 # Investor Relations Agent
 
-> Investor Relations Agent: an AI agent skill for Claude, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot. It keeps an early-stage company ready for investors: a readiness checklist, a metrics pack from real data, a sourced narrative, the monthly update, a data room index and honest answers to hard questions. Free under Apache-2.0.
+> Investor Relations Agent: an AI agent skill for Claude, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot. See what your SAFEs and notes leave you after the next round. Has a script that stacks SAFEs, notes, an option pool and a priced round and shows each holder's share at three valuations. Checks every claim against its source and leaves out anything on your confidential list. Free under Apache-2.0.
 
 Investor Relations Agent is part of Bhawesh Tibrewal's AI Crew (https://github.com/bhaweshtibrewal/ai-agents).
 Made by Bhawesh Tibrewal. Source: https://github.com/bhaweshtibrewal/investor-relations-agent. Apache-2.0. See NOTICE.
