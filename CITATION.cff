@@ -2,15 +2,15 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it using the metadata below."
 type: software
 title: "Investor Relations Agent"
-abstract: "Investor Relations Agent: AI investor relations agent. It keeps an early-stage company investor-ready with a readiness checklist, real-data metrics, a sourced narrative and honest hard-question answers. It never contacts investors. Works in Claude Code and any agent that reads AGENTS.md. Free and open source under Apache-2.0."
+abstract: "Investor Relations Agent: AI investor relations agent. It keeps an early-stage company investor-ready with a readiness checklist, real-data metrics, a sourced narrative and honest hard-question answers. It never contacts investors. Works in any AI assistant or agent that loads Agent Skills or reads AGENTS.md. Free and open source under Apache-2.0."
 authors:
   - given-names: "Bhawesh"
     family-names: "Tibrewal"
 repository-code: "https://github.com/bhaweshtibrewal/investor-relations-agent"
 url: "https://github.com/bhaweshtibrewal/ai-agents"
 license: Apache-2.0
-version: "0.5.1"
-date-released: 2027-01-01
+version: "0.5.2"
+date-released: 2027-01-02
 keywords:
   - "AI investor relations agent"
   - "investor readiness checklist"
@@ -18,12 +18,7 @@ keywords:
   - "investor narrative"
   - "hard investor questions"
   - "fundraising prep"
-  - "Claude Code skill for founders"
+  - "AI agent skill for founders"
   - "AI agent skill"
   - "Agent Skills format"
-  - "Claude skill"
-  - "Claude Code skill"
-  - "ChatGPT skill"
-  - "Gemini skill"
-  - "Codex skill"
   - "AGENTS.md"
