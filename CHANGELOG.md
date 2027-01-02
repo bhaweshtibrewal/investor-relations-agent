@@ -2,6 +2,11 @@
 
 All notable changes to Investor relations are listed here. Versions follow semantic versioning.
 
+## v0.5.3
+
+- Fixed: a note with a rate but no months was calculated without interest. So was one with months but no rate. The run stops now and says what is missing.
+- Fixed: a number with commas and no quotes, such as 8,000,000 in a comma file, was read as 8. The run stops now.
+
 ## v0.5.2
 
 - The public text no longer names specific AI tools: it says any AI assistant or agent.

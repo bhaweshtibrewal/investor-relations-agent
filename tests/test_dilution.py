@@ -93,3 +93,18 @@ def test_worked_example_shows_what_the_script_prints():
     with contextlib.redirect_stdout(buf):
         assert di.main([str(ROOT / "scripts/sample/captable.csv"), "--raise", "3m", "--pre", "6m,12m,18m", "--pool", "10"]) == 0
     assert buf.getvalue().strip() in (ROOT / "references/worked-example.md").read_text()
+
+
+# Found in the script sweep of 2 January 2027. Each of these failed before v0.5.3.
+def test_interest_is_never_left_out_without_a_word():
+    ok = HEAD + "shares,F,1000000,,,,,\n"
+    for tail in ("8,", ",18"):
+        code, out = run(ok + f"note,N,100000,,20,,{tail}\n")
+        assert code == 2 and "rate and months" in out, out
+    assert run(ok + "note,N,100000,,20,,,\n")[0] == 0 and run(ok + "note,N,100000,,20,,8,18\n")[0] == 0 and run(ok + "note,N,100000,,20,,0,18\n")[0] == 0
+
+
+def test_a_number_cut_at_its_commas_stops_the_run():
+    for text in (HEAD + "shares,F,8,000,000\n", "kind,name,amount\nshares,F,8,000,000\n"):
+        code, out = run(text)
+        assert code == 2 and "quotes" in out, out

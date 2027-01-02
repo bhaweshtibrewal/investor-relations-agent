@@ -90,6 +90,9 @@ def read(path: str) -> list[dict]:
         amount = number(d.get("amount", ""), f"{at}: amount")
         if not amount:
             raise Stop(f"{at}: amount is missing or 0.")
+        spill = [c for c in row[len(head):] if c.strip()] + [d[h] for h in ("cap", "discount", "cap_type", "rate", "months") if kind in ("shares", "options", "pool") and d.get(h)]
+        if spill:
+            raise Stop(f'{at}: "{spill[0]}" stands in a column where nothing belongs. Put a number with commas in quotes: "1,000,000".')
         i = {"kind": kind, "name": d.get("name") or kind, "amount": amount, "cap": None, "disc": 0.0, "type": ""}
         if kind in ("safe", "note"):
             i["cap"] = number(d.get("cap", ""), f"{at}: cap") or None
@@ -98,6 +101,8 @@ def read(path: str) -> list[dict]:
             if i["cap"] and i["type"] not in ("post", "pre"):
                 raise Stop(f'{at}: cap_type is "{d.get("cap_type", "")}". Look at the first page of the document: it says post-money or it is an older one (pre).')
             if kind == "note":
+                if bool(d.get("rate")) != bool(d.get("months")):
+                    raise Stop(f"{at}: rate and months belong together. Write 0 in both for a note without interest.")
                 i["amount"] *= 1 + percent(d.get("rate", ""), f"{at}: rate") * (number(d.get("months", ""), f"{at}: months") or 0) / 12
         out.append(i)
     if not any(i["kind"] == "shares" for i in out):
